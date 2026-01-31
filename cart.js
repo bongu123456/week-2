@@ -82,7 +82,7 @@ export function getCartTotal() {
   return total;
 }
 
-//  cart
+// clear cart
 export function clearCart() {
   cartItems = [];
 }

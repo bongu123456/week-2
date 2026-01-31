@@ -1,7 +1,7 @@
-// GIVEN
+// given
 let enrollmentDeadline = new Date("2026-01-20");
 
-// 1️⃣ Check if today is before or after deadline
+// 1️ Check if today is before or after deadline
 let today = new Date();
 
 if (today < enrollmentDeadline) {
@@ -12,7 +12,7 @@ if (today < enrollmentDeadline) {
 
 // --------------------------------------------------
 
-// 2️⃣ Validate user input date
+// 2️ Validate user input date
 let inputDateStr = "2026-02-30";
 
 // Convert string to Date object

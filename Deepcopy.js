@@ -13,14 +13,14 @@ const order = {
     ]
   };
   
-  // 1️⃣ Create deep copy
+  // 1️ Create deep copy
   const orderCopy = structuredClone(order);
   
-  // 2️⃣ Modify copied object
+  // 2️ Modify copied object
   orderCopy.customer.address.city = "Bengaluru";
   orderCopy.items[0].price = 65000;
   
-  // 3️⃣ Verify both objects
+  // 3️ Verify both objects
   console.log("Original Order:", order);
   console.log("Copied Order:", orderCopy);
   

@@ -8,14 +8,14 @@ const user = {
     }
   };
   
-  // 1️⃣ Create a shallow copy
+  // 1️ Create a shallow copy
   const userCopy = { ...user };   // using spread operator
   
-  // 2️⃣ Change values in copied object
+  // 2️  Change values in copied object
   userCopy.name = "Charan";              // primitive change
   userCopy.preferences.theme = "light";  // nested object change
   
-  // 3️⃣ Log both objects
+  // 3 Log both objects
   console.log("Original User:", user);
   console.log("Copied User:", userCopy);
   
