@@ -1,7 +1,7 @@
 // app.js
 
-// Import task functions
-import { addTask, getAllTasks, completeTask } from "./task.js";
+ // Import task functions
+import { addTask, getAllTasks, completeTask } from "../task.js";
 
 // 1. Add some tasks
 console.log(addTask("Study JS", "high", "2026-02-10"));

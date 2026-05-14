@@ -8,7 +8,7 @@ import {
   getCartTotal,
   updateQuantity,
   removeFromCart
-} from "./cart.js";
+} from "../cart.js";
 
 import { processPayment } from "./payment.js";
 
